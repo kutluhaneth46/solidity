@@ -6,6 +6,7 @@ Important Bugfixes:
 Language Features:
 
 Compiler Features:
+* Code Generator: Skip the storage overlap guard on legacy `array.push` (push always targets a fresh element) and drop the redundant struct own-span check in the overlap guard.
 * Yul Optimizer: Shorten the default step sequence of the experimental SSA CFG pipeline, which reduces gas usage and compilation time.
 
 Bugfixes:
